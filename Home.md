@@ -56,6 +56,8 @@ To switch to develop branches:
    $ git checkout develop
 ```   
 
+# **git flow**
+
 For information about the git workflow that esl-epn-translate uses, see the wiki page for a similar github repo: esl-fetch-cds at: 
 
 https://github.com/nawrockie/esl-fetch-cds/wiki
